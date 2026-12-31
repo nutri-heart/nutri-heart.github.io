@@ -375,9 +375,40 @@ h1 {
   font-size: 0.88rem;
 }
 
-.site-footer p {
-  margin: 0;
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem 1.5rem;
   padding-block: 1.2rem;
+}
+
+.site-footer p,
+.footer-links {
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.75rem;
+  color: var(--green);
+  font-weight: 650;
+  text-underline-offset: 0.2em;
+}
+
+.footer-links span {
+  white-space: nowrap;
 }
 
 .preview {
