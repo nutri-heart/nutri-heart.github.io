@@ -51,7 +51,7 @@
       </div>
 
       <a class="event-poster" href="assets/images/flyer_1.jpeg" data-preview="flyer-preview" aria-label="View the full event flyer">
-        <img src="assets/images/flyer_1.jpeg" width="854" height="1280" alt="Global Saree Walkathon 2027 event flyer">
+        <img src="assets/images/flyer_1.jpeg" width="900" height="1600" alt="Global Saree Walkathon 2027 event flyer">
       </a>
     </section>
 
@@ -60,8 +60,18 @@
         <h2 class="section-title" id="updates-title">Latest updates</h2>
         <ul class="updates-list">
           <li>
+            <a class="update" href="assets/images/newYearFlyer.jpeg" data-preview="new-year-preview">
+              <img class="update-image" src="assets/images/newYearFlyer.jpeg" width="1122" height="1402" alt="">
+              <div>
+                <h3>Happy New Year 2027</h3>
+                <p>A New Year greeting from Nutri Heart.</p>
+              </div>
+              <span class="update-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
             <a class="update" href="assets/images/flyer_1.jpeg" data-preview="flyer-preview">
-              <img class="update-image flyer-thumbnail" src="assets/images/flyer_1.jpeg" width="854" height="1280" alt="">
+              <img class="update-image flyer-thumbnail" src="assets/images/flyer_1.jpeg" width="900" height="1600" alt="">
               <div>
                 <h3>Event announcement</h3>
                 <p>See the official 2027 walkathon flyer.</p>
@@ -101,6 +111,19 @@
     </div>
   </footer>
 
+  <dialog class="preview" id="new-year-preview" aria-labelledby="new-year-title">
+    <div class="preview-header">
+      <h2 id="new-year-title">Happy New Year 2027</h2>
+      <form method="dialog">
+        <button class="close-preview" aria-label="Close New Year flyer" autofocus>×</button>
+      </form>
+    </div>
+    <figure>
+      <img src="assets/images/newYearFlyer.jpeg" width="1122" height="1402" alt="Nutri Heart’s Happy New Year 2027 flyer">
+      <figcaption>May the new year bring you good health, happiness, and many reasons to celebrate. See you at the Global Saree Walkathon on Sunday, 7 March 2027.</figcaption>
+    </figure>
+  </dialog>
+
   <dialog class="preview" id="flyer-preview" aria-labelledby="flyer-title">
     <div class="preview-header">
       <h2 id="flyer-title">Event flyer</h2>
@@ -109,7 +132,7 @@
       </form>
     </div>
     <figure>
-      <img src="assets/images/flyer_1.jpeg" width="854" height="1280" alt="Official 2027 Global Saree Walkathon flyer">
+      <img src="assets/images/flyer_1.jpeg" width="900" height="1600" alt="Official 2027 Global Saree Walkathon flyer">
       <figcaption>Presented by Nutri Heart in association with the Netaji Subhas Chandra Bose Indian Cultural Centre, Kuala Lumpur.</figcaption>
     </figure>
   </dialog>
