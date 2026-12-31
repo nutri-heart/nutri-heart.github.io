@@ -1,11 +1,26 @@
-# Nutri Heart events
+# Global Saree Walkathon 2027
 
-A static announcement site for Nutri Heart. GitHub Pages can serve the repository root without a build step.
+**Nutri Heart presents a celebration of women, culture, heritage, and legacy.**
 
-## Preview locally
+Join us for a colourful 2 km walk through Perdana Botanical Garden in Kuala Lumpur on **Sunday, 7 March 2027**.
 
-Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000`.
+The walk is open to all nationalities, ages 12 and up. Saree draping help is available for beginners. Look forward to a finisher medal, a goodie bag, refreshments, and lucky draws. A portion of the proceeds will support charitable causes.
 
-## Post the next event
+## Join the walk
 
-Update the featured event in `index.html` and add new entries at the top of the Latest updates list. Put event media in `assets/`. When the registration form changes, update both form links and replace `assets/images/sign-up-qr.jpeg` with the matching QR code.
+| Entry | Fee per person |
+| --- | --- |
+| Single entry | RM50 |
+| Group of 5 or more | RM45 |
+| Group of 10 or more | RM40 |
+
+[Register for the walkathon](https://forms.gle/pQb5SjjxPbcjG5KNA) · [View the event flyer](assets/images/flyer_1.jpeg)
+
+## Stay in touch
+
+- **Nutri Heart** · 011-1654 1506
+- **Roopali** · 011-2685 4105
+
+[Website](https://nutri-heart.github.io/) · [Instagram](https://www.instagram.com/nutri_heart/) · [WhatsApp Channel](https://whatsapp.com/channel/0029Vb9FvhKCnA7mq5H2VP1k)
+
+*In association with the Netaji Subhas Chandra Bose Indian Cultural Centre, High Commission of India, Kuala Lumpur.*
